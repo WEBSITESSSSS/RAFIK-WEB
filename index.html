@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رفيق البغدادي - كبير معلمي اللغة العربية</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="background-pattern"></div>
+    <div id="floating-letters"></div>
+    <div class="mouse-spotlight" id="mouse-spotlight"></div>
+
+    <nav class="top-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">رفيق البغدادي</a>
+            <div class="menu-toggle" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="#about">نبذة عني</a>
+                <a href="#experience">الخبرات</a>
+                <a href="#education">المؤهلات</a>
+                <a href="#contact" class="nav-contact-btn">تواصل معي</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Full Screen Hero Section -->
+    <header class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="welcome-text">مرحباً بك</span>
+                <h1 class="hero-name">رفيق <br> البغدادي</h1>
+                <h2 class="hero-title">كبير معلمي اللغة العربية</h2>
+                <p class="hero-quote">"أكثر من 30 عامًا من الخبرة في تدريس اللغة العربية وتطوير العملية التعليمية
+                    باستخدام التكنولوجيا"</p>
+                <div class="hero-actions">
+                    <a href="#about" class="btn-primary">استكشف المزيد</a>
+                    <a href="https://wa.me/201068281705" target="_blank" class="btn-secondary">تواصل معي</a>
+                </div>
+            </div>
+
+            <div class="hero-visual-container">
+                <div class="hero-image-wrapper">
+                    <img src="profile.png" alt="رفيق البغدادي" class="hero-image">
+                    <div class="glow-effect"></div>
+                </div>
+                <!-- 3D Floating Assets (Letters) will be generated here by JS -->
+                <div class="hero-3d-assets" id="hero-3d-assets"></div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span class="scroll-text">مرر للأسفل</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <div class="container main-content-wrapper" id="about">
+        <!-- Main Content -->
+        <main class="main-content center-layout">
+            <!-- Video Section -->
+            <section class="card fade-in video-section">
+                <h2 class="card-title"><i class="fas fa-video icon-gold"></i> كبير معلمي اللغة العربية الأستاذ رفيق</h2>
+                <div class="video-container">
+                    <video src="ad-video.mp4" controls preload="metadata" poster="profile.png"></video>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="card fade-in">
+                <h2 class="card-title"><i class="fas fa-info-circle icon-gold"></i> نبذة عني</h2>
+                <p class="about-text">
+                    كبير معلمي اللغة العربية شغوف ومتميز، أمتلك خبرة طويلة تزيد عن ثلاثة عقود في مجال التدريس. أؤمن
+                    بأهمية دمج التكنولوجيا الحديثة في التعليم لتوفير بيئة تعليمية تفاعلية ومبتكرة. أسعى دائمًا لتطوير
+                    مهارات الطلاب اللغوية والأدبية، وتعزيز حبهم للغة الضاد من خلال أساليب تربوية حديثة ومشاريع تعليمية
+                    متطورة.
+                </p>
+            </section>
+
+            <!-- Personal Info Section -->
+            <section class="card fade-in">
+                <h2 class="card-title"><i class="fas fa-user icon-gold"></i> معلومات شخصية</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="icon"><i class="fas fa-flag"></i></span>
+                        <span class="label">الجنسية:</span>
+                        <span class="value">مصري</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon"><i class="fas fa-star-and-crescent"></i></span>
+                        <span class="label">الديانة:</span>
+                        <span class="value">مسلم</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon"><i class="fas fa-book-open"></i></span>
+                        <span class="label">التخصص:</span>
+                        <span class="value">اللغة العربية</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon"><i class="fas fa-briefcase"></i></span>
+                        <span class="label">الخبرة:</span>
+                        <span class="value">أكثر من 30 عامًا</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section class="card fade-in" id="experience">
+                <h2 class="card-title"><i class="fas fa-chalkboard-teacher icon-gold"></i> الخبرة المهنية</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>كبير معلمي اللغة العربية</h3>
+                            <span class="timeline-date">خبرة تزيد عن 30 عامًا</span>
+                            <p>العمل في مدرسة شجرة الدر الإعدادية بالمنصورة، تدريس مناهج اللغة العربية بجميع فروعها،
+                                والمساهمة في الأنشطة الثقافية والأدبية للمدرسة.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section class="card fade-in" id="education">
+                <h2 class="card-title"><i class="fas fa-graduation-cap icon-gold"></i> المؤهلات العلمية</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>دبلوم خاص في مناهج وطرق تدريس اللغة العربية</h3>
+                            <span class="timeline-date">1998 - بتقدير جيد جداً</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>دبلوم مهني في مناهج وطرق تدريس اللغة العربية</h3>
+                            <span class="timeline-date">1997 - بتقدير جيد جداً</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>ليسانس آداب وتربية</h3>
+                            <span class="timeline-date">1996 - بتقدير جيد جداً</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>الرخصة الدولية لقيادة الحاسب الآلي (ICDL)</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="card fade-in">
+                <h2 class="card-title"><i class="fas fa-laptop-code icon-gold"></i> المهارات التقنية</h2>
+                <div class="skills-img-grid">
+
+                    <div class="skill-img-card" onclick="openModal('img/skill-microsoft.jpg')">
+                        <div class="skill-img-wrapper">
+                            <img src="img/skill-microsoft.jpg" alt="مدرب معتمد من مايكروسوفت"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="skill-img-placeholder">
+                                <i class="fab fa-microsoft"></i>
+                            </div>
+                        </div>
+                        <div class="skill-img-label">
+                            <span>مدرب معتمد من مايكروسوفت</span>
+                            <span class="view-cert-hint">انقر لرؤية الشهادة <i
+                                    class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-img-card" onclick="openModal('img/skill-oracle.jpg')">
+                        <div class="skill-img-wrapper">
+                            <img src="img/skill-oracle.jpg" alt="تدريب SQL Oracle"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="skill-img-placeholder">
+                                <i class="fas fa-database"></i>
+                            </div>
+                        </div>
+                        <div class="skill-img-label">
+                            <span>تدريب SQL (Oracle)</span>
+                            <span class="view-cert-hint">انقر لرؤية الشهادة <i
+                                    class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-img-card" onclick="openModal('img/skill-webdesign.jpg')">
+                        <div class="skill-img-wrapper">
+                            <img src="img/skill-webdesign.jpg" alt="تصميم المواقع الإلكترونية"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="skill-img-placeholder">
+                                <i class="fas fa-code"></i>
+                            </div>
+                        </div>
+                        <div class="skill-img-label">
+                            <span>تصميم المواقع الإلكترونية</span>
+                            <span class="view-cert-hint">انقر لرؤية الشهادة <i
+                                    class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-img-card" onclick="openModal('img/skill-edtech.jpg')">
+                        <div class="skill-img-wrapper">
+                            <img src="img/skill-edtech.jpg" alt="استخدام التكنولوجيا في التعليم"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="skill-img-placeholder">
+                                <i class="fas fa-chalkboard"></i>
+                            </div>
+                        </div>
+                        <div class="skill-img-label">
+                            <span>استخدام التكنولوجيا في التعليم</span>
+                            <span class="view-cert-hint">انقر لرؤية الشهادة <i
+                                    class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-img-card" onclick="openModal('img/skill-icdl.jpg')">
+                        <div class="skill-img-wrapper">
+                            <img src="img/skill-icdl.jpg" alt="التدريب على ICDL"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="skill-img-placeholder">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                        </div>
+                        <div class="skill-img-label">
+                            <span>الرخصة الدولية ICDL</span>
+                            <span class="view-cert-hint">انقر لرؤية الشهادة <i
+                                    class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Awards Section -->
+            <section class="card fade-in">
+                <h2 class="card-title"><i class="fas fa-trophy icon-gold"></i> الجوائز والتقدير</h2>
+                <ul class="awards-list interactive-awards">
+                    <li onclick="openModal('img/cert-1.jpg')">
+                        <div class="award-icon"><i class="fas fa-medal"></i></div>
+                        <div class="award-content">
+                            <h4>المعلم المثالي</h4>
+                            <span class="award-year">2009</span>
+                            <span class="view-cert-hint">انقر لرؤية الشهادة <i
+                                    class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </li>
+                    <li onclick="openModal('img/cert-2.jpg')">
+                        <div class="award-icon"><i class="fas fa-award"></i></div>
+                        <div class="award-content">
+                            <h4>المعلم المتميز تكنولوجيًا</h4>
+                            <span class="award-year">2010</span>
+                            <span class="view-cert-hint">انقر لرؤية الشهادة <i
+                                    class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </li>
+                    <li onclick="openModal('img/cert-3.jpg')">
+                        <div class="award-icon"><i class="fas fa-certificate"></i></div>
+                        <div class="award-content">
+                            <h4>شهادات تقدير</h4>
+                            <p>من جهات تعليمية مختلفة تقديرًا للجهود المبذولة في العملية التعليمية.</p>
+                            <span class="view-cert-hint">انقر لرؤية الشهادة <i
+                                    class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="card fade-in" id="contact">
+                <h2 class="card-title"><i class="fas fa-envelope icon-gold"></i> تواصل معي</h2>
+                <div class="contact-buttons-container">
+                    <a href="https://wa.me/201068281705" target="_blank" class="contact-btn whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>واتساب</span>
+                    </a>
+                    <a href="mailto:mrrafik2010@gmail.com" class="contact-btn email-btn">
+                        <i class="fas fa-envelope"></i>
+                        <span>البريد الإلكتروني</span>
+                    </a>
+                    <a href="https://www.facebook.com/share/18XWsaWwD3/" target="_blank"
+                        class="contact-btn facebook-btn">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>فيسبوك</span>
+                    </a>
+                    <a href="https://www.youtube.com/@mrrafikelboghdady" target="_blank"
+                        class="contact-btn youtube-btn">
+                        <i class="fab fa-youtube"></i>
+                        <span>يوتيوب</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Certificate Modal -->
+    <div id="certModal" class="modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <div class="modal-content-container">
+            <img class="modal-content" id="certImage">
+        </div>
+    </div>
+
+    <!-- GSAP for 3D and Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
